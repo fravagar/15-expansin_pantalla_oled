@@ -1,5 +1,9 @@
+input.onLogoEvent(TouchButtonEvent.Pressed, function () {
+    OLED.clear()
+})
 input.onButtonPressed(Button.A, function () {
-    OLED.drawLine(
+    OLED.clear()
+    OLED.drawRectangle(
     0,
     0,
     128,
@@ -7,13 +11,23 @@ input.onButtonPressed(Button.A, function () {
     )
 })
 input.onButtonPressed(Button.B, function () {
-	
+    OLED.clear()
+    OLED.drawLine(
+    0,
+    0,
+    128,
+    0
+    )
+    basic.pause(500)
+    OLED.drawLine(
+    0,
+    0,
+    0,
+    32
+    )
 })
 OLED.init(128, 64)
+OLED.writeStringNewLine("HOLA MUNDO")
 basic.forever(function () {
-    OLED.writeStringNewLine("HOLA MUNDO")
-    basic.pause(2000)
-    OLED.writeNumNewLine(1234567890)
-    basic.pause(2000)
-    OLED.clear()
+	
 })
