@@ -3,12 +3,13 @@ input.onLogoEvent(TouchButtonEvent.Pressed, function () {
 })
 input.onButtonPressed(Button.A, function () {
     OLED.clear()
-    OLED.drawRectangle(
+    OLED.drawLine(
     0,
     0,
     128,
     64
     )
+    basic.pause(500)
 })
 input.onButtonPressed(Button.B, function () {
     OLED.clear()
@@ -17,13 +18,6 @@ input.onButtonPressed(Button.B, function () {
     0,
     128,
     0
-    )
-    basic.pause(500)
-    OLED.drawLine(
-    0,
-    0,
-    0,
-    32
     )
 })
 OLED.init(128, 64)
